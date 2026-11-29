@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026112905,
-  "versionName": "2026.11.29.5",
+  "versionCode": 2026112906,
+  "versionName": "2026.11.29.6",
   "url": "https://github.com/ino-tools/car-due/raw/main/CarDue-latest.apk",
-  "sha256": "ec0da3b69772c8792de7cf8367d08c58c36527fc52d8a10260d0605a486f78c0",
-  "notes_ja": "データの引き継ぎ（スマホを替えるとき）、新しい版のダウンロード、車に乗ったとき・降りたときのお知らせ、ETCカード、車検証のQRコードの読み取り、期限が切れたときの対処法",
-  "notes_en": "Move data to a new phone, download updates, car Bluetooth reminders, ETC card, inspection certificate QR code, what to do after expiry"
+  "sha256": "1cfdbb53c7b9a47be204aeecf05cb3bb815b9b997624bfca8d581fe08236b359",
+  "notes_ja": "すべての期限を写真で読み取れるように。撮った写真は証拠として残せます（見る・共有・削除）。引き継ぎファイルにも写真が入ります",
+  "notes_en": "Read any deadline from a photo, and keep the photo as a record (view, share, delete). Photos are included in the transfer file"
 }
