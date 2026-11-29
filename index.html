@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>クルマの期限 — 車検・自賠責・任意保険の満期を忘れないアプリ</title>
+<meta name="description" content="車検・自賠責保険・任意保険の満期・自動車税・運転免許の期限をまとめて登録し、忘れる前に通知するAndroidアプリ。通信なし・無料。">
+<style>
+  :root { --bg:#070B14; --card:#101830; --text:#F2F5FA; --sub:#9AA6BF; --cyan:#3DE0FF; --green:#34E3A0; --amber:#FFB547; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 70% -10%, #1B0F3D 0%, var(--bg) 60%); color:var(--text);
+         font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 20px 60px; }
+  .pr { font-size:12px; color:var(--sub); border:1px solid #ffffff22; border-radius:8px; padding:6px 10px; display:inline-block; }
+  h1 { font-size:30px; line-height:1.35; margin:18px 0 8px; }
+  h2 { font-size:21px; margin:40px 0 10px; }
+  .lead { color:var(--sub); font-size:16px; }
+  .card { background:var(--card); border:1px solid #ffffff1f; border-radius:18px; padding:18px 20px; margin:12px 0; }
+  .btn { display:inline-block; background:var(--green); color:var(--bg); font-weight:700; text-decoration:none;
+         border-radius:24px; padding:12px 22px; margin-top:12px; }
+  ul { padding-left:1.2em; }
+  li { margin:4px 0; }
+  .ring { width:90px; height:90px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:26px;
+          box-shadow:0 0 22px #3DE0FF66, inset 0 0 0 7px var(--cyan); float:right; margin:0 0 10px 16px; }
+  .note { font-size:13px; color:var(--sub); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td, th { border-bottom:1px solid #ffffff1a; padding:8px 6px; text-align:left; vertical-align:top; }
+  footer { margin-top:48px; font-size:12px; color:var(--sub); }
+  a { color:var(--cyan); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="pr">このページには広告（PR）を含む場合があります</span>
+
+  <h1>クルマの期限<br><span style="font-size:20px;color:var(--sub)">車検・保険の満期を、忘れる前にお知らせ</span></h1>
+  <p class="lead">車検・自賠責保険・任意保険の満期・自動車税・12か月点検・運転免許。クルマにまつわる期限をまとめて登録して、近づいたら通知で知らせる Android アプリです。無料・通信なし。</p>
+  <a class="btn" href="https://github.com/ino-tools/car-due/raw/main/CarDue-latest.apk">Android 版をダウンロード（無料）</a>
+  <p class="note">いまは試作版を GitHub で配布しています（インストールには「提供元不明のアプリ」の許可が必要です）。Google Play での公開を準備中です。</p>
+
+  <h2>こんな「うっかり」を防ぎます</h2>
+  <div class="card">
+    <div class="ring">23</div>
+    <ul>
+      <li>引っ越しで車検の案内ハガキが届かず、車検切れに気づかなかった</li>
+      <li>任意保険の満期を過ぎていて、知らないうちに無保険で運転していた</li>
+      <li>車検のないバイクの自賠責保険だけが切れていた</li>
+      <li>免許の更新期間を過ぎてしまった</li>
+    </ul>
+    <p class="note">車検切れ・自賠責切れのまま公道を走ると、違反点数はそれぞれ6点（前歴がなくても一発で免許停止）です。事故のときの補償にも大きく響きます。</p>
+  </div>
+
+  <h2>できること</h2>
+  <div class="card">
+    <ul>
+      <li><b>車検証の満了日を入れるだけ</b>で、車検・自賠責・自動車税をまとめて登録</li>
+      <li>期限の <b>60日前・30日前・14日前・7日前・前日・当日</b> などに通知（種類によって違います）。期限を過ぎたら1週間ごとにお知らせ</li>
+      <li>「更新した」を押すと、次の期限を自動で計算（車検は2年後、保険は1年後など）</li>
+      <li>オイル交換・タイヤ交換・リース満了など、自由な期限も追加できる</li>
+      <li>入れたデータは<b>スマホの中だけ</b>。インターネットには送りません（通信の権限を持っていないアプリです）</li>
+    </ul>
+  </div>
+
+  <h2>知っておくと得する期限の話</h2>
+  <div class="card">
+    <table>
+      <tr><th>車検</th><td>2025年4月から、有効期間満了日の<b>2か月前</b>から受けても、次の期限は短くなりません。3月は混むので早めの予約がおすすめです。</td></tr>
+      <tr><th>任意保険</th><td>多くの保険会社では、満期日の<b>午後4時</b>に補償が終わります。乗り換えや見直しをするなら、満期の2か月前ごろから見積もりを比べると間に合いやすいです。</td></tr>
+      <tr><th>自賠責保険</th><td>ふつうは車検と一緒に更新します。車検のないバイク（250cc以下）は自分で更新が必要です。</td></tr>
+      <tr><th>自動車税</th><td>4月1日時点の持ち主にかかり、多くの都道府県で5月末が納付期限です。</td></tr>
+      <tr><th>運転免許</th><td>有効期限は誕生日の1か月後。更新は誕生日の1か月前からできます。</td></tr>
+    </table>
+    <p class="note">制度の説明は目安です。正しい期限は、車検証・保険証券・納付書・免許証で確かめてください。</p>
+  </div>
+
+  <h2>任意保険の満期が近い方へ</h2>
+  <div class="card" id="offers">
+    <p>満期の案内が届いたら、そのまま更新する前に、ほかの保険会社と保険料を比べてみるのもひとつの方法です。一括見積もりサービスを使うと、複数の会社の見積もりをまとめて取り寄せられます。</p>
+    <p class="note">（比較サービスへのリンクは準備中です）</p>
+  </div>
+
+  <h2>プライバシー</h2>
+  <p>このアプリは、入力した期限・車の名前・メモを端末の中だけに保存し、外部に送信しません。個人情報を集めることはありません。詳しくは <a href="https://github.com/ino-tools/car-due/blob/main/PRIVACY.md">プライバシーポリシー</a> をご覧ください。</p>
+
+  <footer>
+    開発：ino-tools ／ ソースの配布元：<a href="https://github.com/ino-tools/car-due">github.com/ino-tools/car-due</a><br>
+    このページには、アフィリエイトプログラムによる広告（PR）を含む場合があります。
+  </footer>
+</div>
+</body>
+</html>
