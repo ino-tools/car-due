@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026112901,
-  "versionName": "2026.11.29",
+  "versionCode": 2026112903,
+  "versionName": "2026.11.29.3",
   "url": "https://github.com/ino-tools/car-due/raw/main/CarDue-latest.apk",
-  "sha256": "833423e5570b44f6e98173f1974312d3edcc10bdcdb9696281f7418f96fb51c0",
-  "notes_ja": "最初の版",
-  "notes_en": "First release"
+  "sha256": "3351792f4ba97b688fbe2f5ae15bb10d9bd7cf2f4ee76db3d999a1389c1c57e2",
+  "notes_ja": "車検が近いとき（90日以内）に、車検の予約先を探すボタン（広告）を表示",
+  "notes_en": "Shows a button to find an inspection shop when the inspection is within 90 days (ad)"
 }
